@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+
+.env
+my_env/
+credentials.json
+token.json
+email_handler.log
